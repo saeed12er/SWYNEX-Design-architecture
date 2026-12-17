@@ -1,0 +1,52 @@
+[
+    {
+        "Name": "swynex-isolated-network",
+        "Id": "875889b0dee15fe992dc424f16723d44ba7ff52f8b1d5afeb07fe14d15431cbe",
+        "Created": "2026-12-17T15:16:05.385970402Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.20.0.0/16",
+                    "Gateway": "172.20.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {},
+        "Containers": {
+            "6e4c23529d8f29d27cf7ddd54b5664a07905712747548076cccbd2b81ad8be5e": {
+                "Name": "swynex-isolated-web",
+                "EndpointID": "24d544401433e666dce9ae9c8cde97867aaf00ac0b52d4e9d911dcde8575c404",
+                "MacAddress": "6a:5d:05:5d:19:69",
+                "IPv4Address": "172.20.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.20.0.0/16": {
+                        "IPsInUse": 4,
+                        "DynamicIPsAvailable": 65532
+                    }
+                }
+            }
+        }
+    }
+]

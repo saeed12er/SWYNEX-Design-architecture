@@ -1,0 +1,54 @@
+TEST 3: NETWORK SECURITY VALIDATION
+
+Objective:
+Demonstrate network isolation and communication between containers.
+
+Environment:
+Ubuntu, Windows Subsystem for Linux and Docker Desktop.
+
+Network:
+swynex-isolated-network
+
+Network driver:
+Bridge
+
+Subnet:
+172.20.0.0/16
+
+Gateway:
+172.20.0.1
+
+Internal network setting:
+true
+
+Web server:
+Nginx Alpine
+
+Container:
+swynex-isolated-web
+
+Validation 1:
+Expected: Internal network created.
+Observed: Network created successfully.
+Result: PASS
+
+Validation 2:
+Expected: Internal setting is true.
+Observed: Internal setting is true.
+Result: PASS
+
+Validation 3:
+Expected: Web server responds to an internal request.
+Observed: Nginx welcome HTML page received.
+Result: PASS
+
+Validation 4:
+Expected: No published host ports.
+Observed: No host ports were published.
+Result: PASS
+
+Conclusion:
+The Docker internal network allows communication between connected containers while isolating the network from external connectivity.
+
+Limitation:
+This is a local Docker simulation of network isolation, not an actual AWS Virtual Private Cloud deployment.

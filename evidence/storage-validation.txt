@@ -1,0 +1,35 @@
+TEST 2: STORAGE SECURITY VALIDATION
+
+Objective:
+Demonstrate private storage using Linux file permissions.
+
+Environment:
+Ubuntu on Windows Subsystem for Linux.
+
+Directory:
+private-storage
+
+Expected directory permission:
+drwx------
+
+Observed directory permission:
+drwx------
+
+Expected file permission:
+-rw-------
+
+Observed file permission:
+-rw-------
+
+Commands:
+chmod 700 private-storage
+chmod 600 private-storage/project-data.txt
+
+Result:
+PASS
+
+Conclusion:
+Only the file owner has access to the private directory and permission to read and write the project data file.
+
+Limitation:
+This is a local Linux storage simulation, not an actual Amazon Simple Storage Service test.

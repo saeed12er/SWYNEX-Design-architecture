@@ -1,0 +1,30 @@
+TEST 1: IDENTITY AND ACCESS CONTROL VALIDATION
+
+Objective:
+Demonstrate restricted file access using Linux permissions.
+
+Environment:
+Ubuntu on Windows Subsystem for Linux.
+
+Initial permissions:
+-rw-r--r--
+
+Command:
+chmod 600 confidential.txt
+
+Expected permissions:
+-rw-------
+
+Observed permissions:
+-rw-------
+
+Result:
+PASS
+
+Conclusion:
+The file owner has read and write permissions.
+Group members and other users have no permissions.
+
+Limitation:
+This is a local Linux file-permission simulation.
+It does not validate AWS Identity and Access Management.
