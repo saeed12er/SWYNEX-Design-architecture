@@ -1,6 +1,5 @@
 # SWynex Cloud Computing Internship
-cd "/mnt/d/SWYNEX Internship/SWynex-Task01"
-nano README.md## Task 01: Design Architecture
+
 
 ### 1. Project Overview
 This project demonstrates a simulated cloud architecture focusing on identity, storage and network security boundaries.
